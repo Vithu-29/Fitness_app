@@ -1,3 +1,60 @@
+# FitBuddy — Health & Wellness (Expo + NativeWind)
+
+Lightweight React Native app built with Expo showcasing exercises and wellness tips. Uses local mock JSON data, Redux Toolkit, AsyncStorage, NativeWind (Tailwind for RN) and Expo Router.
+
+Getting started
+
+1. Install dependencies (PowerShell):
+
+```powershell
+# Install runtime deps
+npm install
+
+# Expo router
+npx expo install expo-router
+
+# NativeWind runtime
+npm install nativewind
+npm install -D tailwindcss postcss autoprefixer
+
+# Redux
+npm install @reduxjs/toolkit react-redux
+
+# AsyncStorage
+npx expo install @react-native-async-storage/async-storage
+
+# Formik + Yup
+npm install formik yup
+
+# Vector icons
+npx expo install @expo/vector-icons
+
+# Gesture handler
+npx expo install react-native-gesture-handler
+```
+
+2. Start Expo:
+
+```powershell
+npm run start
+# or
+expo start
+```
+
+Notes
+- Login with demo credentials: `username: demo`, `password: password123` (stored in `assets/mock/users.json`).
+- Mock items: `assets/mock/items.json`.
+- Navigation uses Expo Router (file-based) under `app/`.
+
+Folder overview
+- `app/` — Expo Router pages and layouts
+- `components/` — UI components (`Card`, `Header`)
+- `redux/` — store, slices, typed hooks
+- `services/` — mockService for local JSON
+- `assets/mock/` — mock data files
+
+Next steps
+- Polish UI further, add animations, or integrate a real backend.
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
