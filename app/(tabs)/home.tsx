@@ -24,7 +24,7 @@ export default function Home() {
 
     return (
         <View style={{ flex: 1, backgroundColor: theme === 'dark' ? '#0B0B13' : '#FFFFFF' }}>
-            {/* Gradient Header */}
+            {/* Header Section */}
             <LinearGradient
                 colors={['#6E3CE7', '#0AB0D6']}
                 start={{ x: 0, y: 0 }}

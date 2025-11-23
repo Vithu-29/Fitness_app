@@ -23,7 +23,7 @@ export default function Profile() {
     return (
         <View style={{ flex: 1, backgroundColor: theme === 'dark' ? '#0B0B13' : '#FFFFFF' }}>
 
-            {/* Header Section with Gradient */}
+            {/* Header Section */}
             <LinearGradient
                 colors={['#6E3CE7', '#0AB0D6']}
                 start={{ x: 0, y: 0 }}
@@ -114,7 +114,7 @@ export default function Profile() {
                     <Feather name="chevron-right" size={20} color="#9CA3AF" />
                 </TouchableOpacity>
 
-                {/* Gradient Logout Button */}
+                {/* Logout Button */}
                 <LinearGradient
                     colors={['#FF4D4D', '#FF0000']}
                     start={{ x: 0, y: 0 }}

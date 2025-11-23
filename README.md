@@ -1,16 +1,43 @@
-# FitBuddy — Health & Wellness (Expo + NativeWind)
+# FitBuddy — Health & Wellness App (Expo + NativeWind)
 
-Lightweight React Native app built with Expo showcasing exercises and wellness tips. Uses local mock JSON data, Redux Toolkit, AsyncStorage, NativeWind (Tailwind for RN) and Expo Router.
+**FitBuddy** is a lightweight React Native app built with **Expo**, designed to help users track fitness habits, discover workouts, and maintain a healthy lifestyle. The app uses **local mock JSON data**, **Redux Toolkit**, **AsyncStorage**, **NativeWind (Tailwind for React Native)**, and **Expo Router** for smooth navigation.
 
-Getting started
+---
 
-1. Install dependencies (PowerShell):
+## Features
+
+* **User Authentication:** Login & Registration with mock data
+* **Home Screen:** Discover workouts with pull-to-refresh
+* **Favourites:** Save favourite workouts with gradient cards
+* **Profile:** View user details and quick actions like Settings & Logout
+* **Gamification:** Track progress and rewards (planned feature)
+* **Redux Toolkit:** State management for user and workouts
+* **NativeWind:** Tailwind-style UI for React Native
+* **AsyncStorage:** Persistent login & local storage
+* **Responsive UI:** Gradient headers, rounded cards, and shadow effects
+
+---
+
+## Demo Credentials
+
+* **Username:** `demo`
+* **Password:** `password123`
+
+> Credentials are stored in `assets/mock/users.json`.
+
+---
+
+## Getting Started
+
+### 1. Install Dependencies
+
+Open PowerShell / Terminal in your project directory:
 
 ```powershell
-# Install runtime deps
+# Install runtime dependencies
 npm install
 
-# Expo router
+# Expo Router
 npx expo install expo-router
 
 # NativeWind runtime
@@ -23,17 +50,20 @@ npm install @reduxjs/toolkit react-redux
 # AsyncStorage
 npx expo install @react-native-async-storage/async-storage
 
-# Formik + Yup
+# Formik + Yup for forms
 npm install formik yup
 
-# Vector icons
+# Expo Vector Icons
 npx expo install @expo/vector-icons
 
-# Gesture handler
+# Gesture Handler
 npx expo install react-native-gesture-handler
+
+# Expo Linear Gradient
+npx expo install expo-linear-gradient
 ```
 
-2. Start Expo:
+### 2. Start the App
 
 ```powershell
 npm run start
@@ -41,67 +71,66 @@ npm run start
 expo start
 ```
 
-Notes
-- Login with demo credentials: `username: demo`, `password: password123` (stored in `assets/mock/users.json`).
-- Mock items: `assets/mock/items.json`.
-- Navigation uses Expo Router (file-based) under `app/`.
+You can open the app on:
 
-Folder overview
-- `app/` — Expo Router pages and layouts
-- `components/` — UI components (`Card`, `Header`)
-- `redux/` — store, slices, typed hooks
-- `services/` — mockService for local JSON
-- `assets/mock/` — mock data files
+* **Android Emulator**
+* **iOS Simulator**
+* **Expo Go App**
+* **Development Build**
 
-Next steps
-- Polish UI further, add animations, or integrate a real backend.
-# Welcome to your Expo app 👋
+---
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Project Structure
 
-## Get started
+```
+app/             # Expo Router pages and layouts
+components/      # UI components (Card, Header, etc.)
+redux/           # Store, slices, typed hooks
+services/        # Mock API service (mock JSON handling)
+assets/mock/     # Mock data files (users, workouts)
+```
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Screens Overview
 
-2. Start the app
+* **Login / Register:** Form validation using Formik + Yup, gradient backgrounds
+* **Home:** Discover workouts, pull-to-refresh, dynamic gradient header
+* **Favourites:** Saved workouts with gradient cards, empty state illustration
+* **Profile:** User info, quick actions, logout button with gradient header
+* **Future Features:** Gamification, streaks, rewards, habit tracking insights
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Useful Commands
 
 ```bash
+# Start Expo with cache cleared
+expo start -c
+
+# Reset project (moves starter code to app-example)
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Learn More
 
-To learn more about developing your project with Expo, look at the following resources:
+* [Expo Documentation](https://docs.expo.dev/) — Fundamentals & guides
+* [NativeWind Docs](https://www.nativewind.dev/) — Tailwind for React Native
+* [Redux Toolkit](https://redux-toolkit.js.org/) — State management
+* [Formik](https://formik.org/) & [Yup](https://github.com/jquense/yup) — Form handling & validation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## Community
 
-Join our community of developers creating universal apps.
+Join the Expo and React Native community to share ideas and get support:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* [Expo GitHub](https://github.com/expo/expo)
+* [Expo Discord](https://chat.expo.dev/)
+* [React Native Community](https://reactnative.dev/community)
+
+---
+
+💡 **Tip:** This project currently uses **mock JSON data**. You can easily replace it with a real backend API in `services/mockService.ts` when ready.

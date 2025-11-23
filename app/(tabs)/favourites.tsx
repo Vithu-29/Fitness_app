@@ -13,7 +13,7 @@ export default function Favourites() {
 
     return (
         <View style={{ flex: 1, backgroundColor: theme === 'dark' ? '#0B0B13' : '#FFFFFF' }}>
-            {/* Header Section with Gradient */}
+            {/* Header Section */}
             <LinearGradient
                 colors={['#6E3CE7', '#0AB0D6']}
                 start={{ x: 0, y: 0 }}
@@ -24,7 +24,7 @@ export default function Favourites() {
                     <View>
                         <Text className="text-white/80 text-sm font-medium">Your Collection</Text>
                         <Text className="text-white text-2xl font-bold mt-1">
-                            Favourites ❤️
+                            Favourites
                         </Text>
                     </View>
                     <View className="bg-white/20 p-3 rounded-full">
